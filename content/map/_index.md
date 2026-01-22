@@ -2,6 +2,6 @@
 weight: 200
 bookFlatSection: true
 bookCollapseSection: true
-title: "哈希表"
+title: "Hash Map"
 slug: /
 ---

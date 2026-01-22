@@ -2,6 +2,6 @@
 weight: 100
 bookFlatSection: true
 bookCollapseSection: true
-title: "数组与切片"
+title: "Arrays and Slices"
 slug: /
 ---
